@@ -9,7 +9,7 @@
 # Python Resources
 1. [Full Stack Python](https://www.fullstackpython.com/)
 
-# HTML Tools
+# Web Tools
 1. Browser Compatibility - [Pleeease](https://www.fullstackpython.com/)
 1. Browser Compatibility css - [can i use](http://caniuse.com/)
 
