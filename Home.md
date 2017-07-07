@@ -8,6 +8,7 @@
 
 # Development Resources
 1. Python - [Full Stack Python](https://www.fullstackpython.com/)
+1. Web - [Mozilla](https://developer.mozilla.org/en-US/)
 
 # Web Tools
 1. Browser Compatibility - [Pleeease](https://www.fullstackpython.com/)
