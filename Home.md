@@ -15,7 +15,7 @@
 1. Browser Compatibility css - [can i use](http://caniuse.com/)
 
 # Python Tools
-1. [Python Visualizer](https://www.coursera.org/learn/learn-to-program/supplement/ifEep/resources)  
+1. [Python Visualizer](http://pythontutor.com/visualize.html#mode=edit)  
 
 # Study resources
 1. [Free Code Camp](https://medium.freecodecamp.org/the-best-data-science-courses-on-the-internet-ranked-by-your-reviews-6dc5b910ea40)
