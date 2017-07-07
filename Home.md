@@ -6,8 +6,8 @@
 # Coding Practice:
 1. [Interview Cake](https://www.interviewcake.com/)
 
-# Python Resources
-1. [Full Stack Python](https://www.fullstackpython.com/)
+# Development Resources
+1. Python - [Full Stack Python](https://www.fullstackpython.com/)
 
 # Web Tools
 1. Browser Compatibility - [Pleeease](https://www.fullstackpython.com/)
