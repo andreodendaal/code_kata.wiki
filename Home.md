@@ -18,9 +18,9 @@
 1. [Python Visualizer](http://pythontutor.com/visualize.html#mode=edit)  
 
 # Study resources
-1. [Free Code Camp](https://medium.freecodecamp.org/the-best-data-science-courses-on-the-internet-ranked-by-your-reviews-6dc5b910ea40)
-1. [Talk Python](https://training.talkpython.fm/courses/all)
-1. [Khan Academy](https://www.khanacademy.org/computing/computer-programming)
+1. [Free Code Camp](https://medium.freecodecamp.org/the-best-data-science-courses-on-the-internet-ranked-by-your-reviews-6dc5b910ea40) [Free]
+1. [Talk Python](https://training.talkpython.fm/courses/all) [Paid]
+1. [Khan Academy](https://www.khanacademy.org/computing/computer-programming) [Free]
 
 
 
