@@ -21,6 +21,7 @@
 1. [Free Code Camp](https://medium.freecodecamp.org/the-best-data-science-courses-on-the-internet-ranked-by-your-reviews-6dc5b910ea40) [Free]
 1. [Talk Python](https://training.talkpython.fm/courses/all) [Paid]
 1. [Khan Academy](https://www.khanacademy.org/computing/computer-programming) [Free]
+1. [Data Camp](https://www.datacamp.com/home) [Free and Paid]
 
 
 
